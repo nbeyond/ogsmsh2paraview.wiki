@@ -10,3 +10,4 @@ To open OpenGeoSys meshes on ParaView, a Programmable Source Script is written f
 
 Note: The script needs some work for including various other elements used in OpenGeoSys. It should not be difficult to revise as you like to suit your need. Any revision will be welcome. 
 
+[[https://github.com/nbeyond/ogsmsh2paraview/blob/master/examples/daejeon.png|alt=octocat]]
